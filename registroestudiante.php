@@ -2,7 +2,7 @@
 $servidor = "localhost";
 $usuario = "root";
 $contrasena = "";
-$basededatos = "Libreria";
+$basededatos = "libreria";
 $conexion = new mysqli($servidor, $usuario, $contrasena, $basededatos);
 if ($conexion->connect_error) {
 die("Conexión fallida: " . $conexion->connect_error);
