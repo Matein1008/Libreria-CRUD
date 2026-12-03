@@ -2,7 +2,7 @@
 $servidor = "localhost";
 $usuario = "root";
 $contrasena = "";
-$basededatos = "libreria";
+$basededatos = "Libreria";
 $conexion = new mysqli($servidor, $usuario, $contrasena, $basededatos);
 if ($conexion->connect_error) {
 die("Conexión fallida: " . $conexion->connect_error);
@@ -23,4 +23,4 @@ $conexion->close();
 ?>
 <br><br>
 <a href="formregistroestudiante.php">Registrar otro Estudiante</a> |
-<a href="productos.php">Ver Estudiantes</a>
+<a href="estudiantes.php">Ver Estudiantes</a>
